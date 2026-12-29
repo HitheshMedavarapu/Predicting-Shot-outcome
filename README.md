@@ -1,0 +1,2 @@
+In this project I am predicting the shot outcome of a random event in a soccer match. The attributes I have all in one or other way effect the outcome of whether the shot taken is On target, Off target, Blocked or hit the crossbar. The attributes are: time, side, event type, player name, Team names, location, situation, body part used.
+This kind of technology is used in Actual soccer matches as they predict the goal outcome based on the shot position, player, defending player's postion and various other attributes.
